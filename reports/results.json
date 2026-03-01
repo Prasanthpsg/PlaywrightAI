@@ -1,0 +1,379 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\HP\\OneDrive\\Documents\\MyData\\Playwright\\PlaywrightAI\\playwright.config.ts",
+    "rootDir": "C:/Users/HP/OneDrive/Documents/MyData/Playwright/PlaywrightAI/tests/specs",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 1800000,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/HP/OneDrive/Documents/MyData/Playwright/PlaywrightAI/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/HP/OneDrive/Documents/MyData/Playwright/PlaywrightAI/tests/specs",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "./reports/html"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "./reports/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "./reports/junit.xml"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "registration.spec.ts",
+      "file": "registration.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Registration - Positive Tests (Happy Path)",
+          "file": "registration.spec.ts",
+          "line": 28,
+          "column": 15,
+          "specs": [
+            {
+              "title": "TC001: Should register user successfully with all fields",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 15752,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[2026-03-01T07:29:10.942Z] [INFO] Setting up RegisterPage fixture\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:10.943Z] [DEBUG] Initializing RegisterPage\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:10.944Z] [INFO] Navigating to: https://bakkappan.github.io/Testers-Talk-Practice-Site/\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:11.533Z] [INFO] Successfully navigated to: https://bakkappan.github.io/Testers-Talk-Practice-Site/\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:13.509Z] [INFO] Asserting element visible: input[placeholder=\"Username\"]\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:15.976Z] [INFO] Asserting element visible: input[placeholder=\"Password\"]\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:17.930Z] [INFO] Asserting element visible: #appName\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:19.095Z] [INFO] Form is ready for input\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:19.095Z] [INFO] RegisterPage loaded successfully\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:19.096Z] [INFO] Creating test user: testuser1772350159096@example.com\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:19.097Z] [INFO] Starting TC001: Successful registration with all fields\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:19.097Z] [INFO] Asserting element visible: input[placeholder=\"Username\"]\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:19.949Z] [INFO] Asserting element visible: input[placeholder=\"Password\"]\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:20.601Z] [INFO] Asserting element visible: #appName\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:21.326Z] [INFO] Form is ready for input\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:21.326Z] [INFO] ✓ Registration form is ready\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:21.326Z] [INFO] Filling registration form for user: testuser1772350159096@example.com\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:21.326Z] [INFO] Filling input input[placeholder=\"Username\"] with value: TestersTalk\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:22.694Z] [INFO] Filling input input[placeholder=\"Password\"] with value: TestersTalk\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:23.649Z] [INFO] Form filled successfully\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:23.649Z] [INFO] ✓ Form filled with user data\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:23.649Z] [INFO] Submitting registration form\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:23.650Z] [INFO] Clicking element: button:has-text(\"Login\")\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:23.888Z] [INFO] Waiting for element visible: #account-section h2\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:23.890Z] [INFO] Waiting for element visible: .alert-danger\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:26.057Z] [INFO] ✓ Form submitted\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:26.057Z] [INFO] Asserting element visible: #account-section h2\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:26.122Z] [INFO] ✓ Success message displayed: 💰 Account Management\n"
+                        },
+                        {
+                          "text": "[2026-03-01T07:29:26.126Z] [INFO] Tearing down RegisterPage fixture\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-01T07:29:10.185Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "1e5aa7b6f95ae669165d-639acbb0d53ab1c6a90e",
+              "file": "registration.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "TC002: Should register multiple users successfully",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "C:\\Users\\HP\\OneDrive\\Documents\\MyData\\Playwright\\PlaywrightAI\\tests\\specs\\registration.spec.ts",
+                        "line": 60,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-01T07:29:26.373Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "C:\\Users\\HP\\OneDrive\\Documents\\MyData\\Playwright\\PlaywrightAI\\tests\\specs\\registration.spec.ts",
+                            "line": 60,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "1e5aa7b6f95ae669165d-276c382be9b77c874b01",
+              "file": "registration.spec.ts",
+              "line": 60,
+              "column": 8
+            },
+            {
+              "title": "TC003: Should register user without optional phone field",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "C:\\Users\\HP\\OneDrive\\Documents\\MyData\\Playwright\\PlaywrightAI\\tests\\specs\\registration.spec.ts",
+                        "line": 84,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-01T07:29:26.373Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "C:\\Users\\HP\\OneDrive\\Documents\\MyData\\Playwright\\PlaywrightAI\\tests\\specs\\registration.spec.ts",
+                            "line": 84,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "1e5aa7b6f95ae669165d-a3e3cc68523715b6ca83",
+              "file": "registration.spec.ts",
+              "line": 84,
+              "column": 8
+            },
+            {
+              "title": "TC004: Should correctly fill and retrieve form values",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "skip",
+                      "location": {
+                        "file": "C:\\Users\\HP\\OneDrive\\Documents\\MyData\\Playwright\\PlaywrightAI\\tests\\specs\\registration.spec.ts",
+                        "line": 107,
+                        "column": 8
+                      }
+                    }
+                  ],
+                  "expectedStatus": "skipped",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-01T07:29:26.374Z",
+                      "annotations": [
+                        {
+                          "type": "skip",
+                          "location": {
+                            "file": "C:\\Users\\HP\\OneDrive\\Documents\\MyData\\Playwright\\PlaywrightAI\\tests\\specs\\registration.spec.ts",
+                            "line": 107,
+                            "column": 8
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "1e5aa7b6f95ae669165d-c9241de60fe559c7d51c",
+              "file": "registration.spec.ts",
+              "line": 107,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-03-01T07:29:08.396Z",
+    "duration": 18443.55,
+    "expected": 1,
+    "skipped": 3,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,62 @@
+<testsuites id="" name="" tests="4" failures="0" skipped="3" errors="0" time="18.44355">
+<testsuite name="registration.spec.ts" timestamp="2026-03-01T07:29:08.661Z" hostname="chromium" tests="4" failures="0" skipped="3" time="15.752" errors="0">
+<testcase name="Registration - Positive Tests (Happy Path) › TC001: Should register user successfully with all fields" classname="registration.spec.ts" time="15.752">
+<system-out>
+<![CDATA[[2026-03-01T07:29:10.942Z] [INFO] Setting up RegisterPage fixture
+[2026-03-01T07:29:10.943Z] [DEBUG] Initializing RegisterPage
+[2026-03-01T07:29:10.944Z] [INFO] Navigating to: https://bakkappan.github.io/Testers-Talk-Practice-Site/
+[2026-03-01T07:29:11.533Z] [INFO] Successfully navigated to: https://bakkappan.github.io/Testers-Talk-Practice-Site/
+[2026-03-01T07:29:13.509Z] [INFO] Asserting element visible: input[placeholder="Username"]
+[2026-03-01T07:29:15.976Z] [INFO] Asserting element visible: input[placeholder="Password"]
+[2026-03-01T07:29:17.930Z] [INFO] Asserting element visible: #appName
+[2026-03-01T07:29:19.095Z] [INFO] Form is ready for input
+[2026-03-01T07:29:19.095Z] [INFO] RegisterPage loaded successfully
+[2026-03-01T07:29:19.096Z] [INFO] Creating test user: testuser1772350159096@example.com
+[2026-03-01T07:29:19.097Z] [INFO] Starting TC001: Successful registration with all fields
+[2026-03-01T07:29:19.097Z] [INFO] Asserting element visible: input[placeholder="Username"]
+[2026-03-01T07:29:19.949Z] [INFO] Asserting element visible: input[placeholder="Password"]
+[2026-03-01T07:29:20.601Z] [INFO] Asserting element visible: #appName
+[2026-03-01T07:29:21.326Z] [INFO] Form is ready for input
+[2026-03-01T07:29:21.326Z] [INFO] ✓ Registration form is ready
+[2026-03-01T07:29:21.326Z] [INFO] Filling registration form for user: testuser1772350159096@example.com
+[2026-03-01T07:29:21.326Z] [INFO] Filling input input[placeholder="Username"] with value: TestersTalk
+[2026-03-01T07:29:22.694Z] [INFO] Filling input input[placeholder="Password"] with value: TestersTalk
+[2026-03-01T07:29:23.649Z] [INFO] Form filled successfully
+[2026-03-01T07:29:23.649Z] [INFO] ✓ Form filled with user data
+[2026-03-01T07:29:23.649Z] [INFO] Submitting registration form
+[2026-03-01T07:29:23.650Z] [INFO] Clicking element: button:has-text("Login")
+[2026-03-01T07:29:23.888Z] [INFO] Waiting for element visible: #account-section h2
+[2026-03-01T07:29:23.890Z] [INFO] Waiting for element visible: .alert-danger
+[2026-03-01T07:29:26.057Z] [INFO] ✓ Form submitted
+[2026-03-01T07:29:26.057Z] [INFO] Asserting element visible: #account-section h2
+[2026-03-01T07:29:26.122Z] [INFO] ✓ Success message displayed: 💰 Account Management
+[2026-03-01T07:29:26.126Z] [INFO] Tearing down RegisterPage fixture
+]]>
+</system-out>
+</testcase>
+<testcase name="Registration - Positive Tests (Happy Path) › TC002: Should register multiple users successfully" classname="registration.spec.ts" time="0">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Registration - Positive Tests (Happy Path) › TC003: Should register user without optional phone field" classname="registration.spec.ts" time="0">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="Registration - Positive Tests (Happy Path) › TC004: Should correctly fill and retrieve form values" classname="registration.spec.ts" time="0">
+<properties>
+<property name="skip" value="">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+</testsuites>
